@@ -27,7 +27,7 @@ export default function Home({ allPostsData }) {
       <title>{siteTitle}</title>
     </Head>
     <section className={utilStyles.headingMd}>
-      <p>こんにちは、Ryo codeです。Next.jsでブログを作成しています。</p>
+      <p>こんにちは、Ryo codeです。Next.jsでブログを作成しています。日々学び中</p>
     </section>
 
     <section className={`${utilStyles.headingMd} ${utilStyles.padding1px}`}>
